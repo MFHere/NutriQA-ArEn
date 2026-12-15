@@ -27,7 +27,7 @@ Figure 2. Phase 1 routes: (a) Altibbi consultations, collected and filtered; (b)
 
 [REPRODUCIBILITY.md](REPRODUCIBILITY.md) documents the available historical evidence, confirmed production settings, final dataset checksums, and remaining gaps. External model services and source changes may prevent identical reruns.
 
-The v1 dataset is deposited at [Zenodo record 24086067](https://zenodo.org/records/24086067). During peer review the Excel dataset is intended for editors and reviewers through a confidential link supplied separately. The authors plan public availability at the same record after acceptance or publication. Refer to the record for the applicable release and license information.
+The v1 dataset is deposited at: [Zenodo record 24086067] (https://zenodo.org/records/24091301). During peer review the Excel dataset is intended for editors and reviewers through a confidential link supplied separately. The authors plan public availability at the same record after acceptance or publication. Refer to the record for the applicable release and license information.
 
 ## Citation
 
