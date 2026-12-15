@@ -31,4 +31,5 @@ The v1 dataset is deposited at [Zenodo record 24086067](https://zenodo.org/recor
 
 ## Citation
 
-Cite the associated NutriQA-ArEn manuscript and the version-specific Zenodo dataset record when they are available.
+The associated NutriQA-ArEn manuscript @: 
+and the version-specific Zenodo dataset @ : https://zenodo.org/records/24091301 .
