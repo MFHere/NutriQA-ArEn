@@ -15,6 +15,11 @@ The standalone `Fig2 AltibbiYoutubeBooks.svg` reflects an earlier pipeline layou
 
 Install and run each component in a separate Python environment using its own README and dependency files. Dependency snapshots describe the currently inspected component environments, not necessarily the historical production environments. The components also require external APIs and source access. Example commands in a README are not necessarily the historical production commands. Protect API keys and any source-derived sensitive data.
 
+<img width="1454" height="435" alt="image" src="https://github.com/user-attachments/assets/a9a85656-96d8-4bb0-a30b-881de36e8ebf" />
+
+
+<img width="815" height="795" alt="image" src="https://github.com/user-attachments/assets/d3074b6a-a1b4-4f15-8dea-fbe2be56aea4" />
+
 ## Reproducibility and release
 
 [REPRODUCIBILITY.md](REPRODUCIBILITY.md) documents the available historical evidence, confirmed production settings, final dataset checksums, and remaining gaps. External model services and source changes may prevent identical reruns.
