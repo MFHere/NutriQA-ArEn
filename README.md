@@ -17,8 +17,11 @@ Install and run each component in a separate Python environment using its own RE
 
 <img width="1454" height="435" alt="image" src="https://github.com/user-attachments/assets/a9a85656-96d8-4bb0-a30b-881de36e8ebf" />
 
+Figure 1. Four-phase NutriQA-ArEn pipeline. Phase 1 is source-specific; Phases 2–4 are shared by all sources.
 
 <img width="815" height="795" alt="image" src="https://github.com/user-attachments/assets/d3074b6a-a1b4-4f15-8dea-fbe2be56aea4" />
+
+Figure 2. Phase 1 routes: (a) Altibbi consultations, collected and filtered; (b) QA generated from video subtitles or transcripts; (c) QA generated from OCR-digitized books and guides. All routes produce Arabic QA for shared processing.
 
 ## Reproducibility and release
 
